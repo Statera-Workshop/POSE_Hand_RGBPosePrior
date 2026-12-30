@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_handrgb_model.pth",
+      "run": "pp_handrgb",
+      "sha256": "ebe0c8e21f9479d1d5ce304897773375785e1b83d5e17f838492bff67d1bfabc",
+      "mb": 13.6
+    }
+  ]
+}
