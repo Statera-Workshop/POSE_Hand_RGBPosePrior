@@ -1,0 +1,31 @@
+{
+  "model": "pp_handrgb_s782",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "MPJPE_skill",
+  "value": 0.8983500907035338,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.3
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 04:42:27",
+  "extra": {
+    "params": 3397819,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 782,
+    "bs": 32,
+    "simple_reference": 0.0,
+    "train_min": 3.6,
+    "peak_vram_gb": 0.56,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 2.0573945767680804,
+  "last10_loss": 0.49046373354891937,
+  "steps": 12000,
+  "gpu_h": 0.06,
+  "end": "2026-12-31 04:46:01"
+}
